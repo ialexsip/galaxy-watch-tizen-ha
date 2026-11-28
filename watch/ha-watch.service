@@ -1,0 +1,11 @@
+[Unit]
+Description=Home Assistant Galaxy Watch Monitor
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/node /home/owner/share/watch-server.js
+Restart=on-failure
+RestartSec=15
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,11 @@
+[Unit]
+Description=Home Assistant Watch Gesture Controller
+
+[Service]
+Type=simple
+ExecStart=/bin/bash /home/owner/share/ha-watch-control.sh
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=default.target

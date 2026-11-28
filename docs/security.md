@@ -1,0 +1,3 @@
+## Security
+
+The original HTTP server listens on `0.0.0.0:8765` and returns telemetry for any HTTP request. It has no authentication, TLS or source-address restriction. The bind address is not a personal IP address. The API is read-only but exposes device status to reachable clients. Keep it on a trusted LAN and restrict access to Home Assistant with network firewall rules where possible. Never forward TCP 8765 or the debugging port 26101 to the internet. Local HTTP traffic is unencrypted. Avoid sharing raw SDB output, logs, screenshots, identifiers or configuration containing real IPs. This project does not modify firmware or request root access; it does install persistent user services.

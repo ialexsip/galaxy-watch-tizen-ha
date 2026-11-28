@@ -1,0 +1,8 @@
+type: entities
+title: Galaxy Watch
+entities:
+  - entity: sensor.galaxy_watch_battery
+  - entity: sensor.galaxy_watch_charging_status
+  - entity: sensor.galaxy_watch_battery_temperature
+  - entity: sensor.galaxy_watch_uptime
+  - entity: sensor.galaxy_watch_model
