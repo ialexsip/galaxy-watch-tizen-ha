@@ -17,4 +17,6 @@ Tested device reported during development: Samsung Galaxy Watch 42 mm (SM-R810),
 
 See [manual installation](docs/installation.md), [architecture](docs/architecture.md), [troubleshooting](docs/troubleshooting.md), [security](docs/security.md) and [manual removal](docs/uninstallation.md). The Home Assistant examples are in `home-assistant/`. No automated installer is included.
 
-License: not yet selected by the project author.
+## License
+
+This project is released under the [MIT License](LICENSE).
